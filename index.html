@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Ревнивый помощник: кадры</title><style>
+body{font-family:system-ui,sans-serif;margin:0;background:#f4f2ef;color:#222;line-height:1.45}main{max-width:1150px;margin:auto;padding:14px}
+h2{margin-top:1.6em;border-bottom:2px solid #e8742a}h3{margin:1.6em 0 .3em;color:#b4521a}p{margin:.25em 0}
+.gs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}figure{margin:0;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 1px 3px #0002}
+figure img{width:100%;display:block;cursor:zoom-in}figcaption{padding:6px 10px;font-size:14px}
+.kadr{background:#fff;border-radius:10px;padding:10px;margin:10px 0;box-shadow:0 1px 4px #0002}.nm{font-weight:600;margin-bottom:6px}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:8px}@media(max-width:700px){.ab{grid-template-columns:1fr}}
+.btn{margin-top:8px;display:flex;gap:8px;flex-wrap:wrap}button{font-size:16px;padding:8px 14px;border-radius:8px;border:1px solid #bbb;background:#fafafa;cursor:pointer}
+button.on{background:#e8742a;color:#fff;border-color:#e8742a}textarea{width:100%;box-sizing:border-box;margin-top:6px;min-height:38px;font-size:15px}
+#out{position:sticky;bottom:0;background:#222;color:#fff;padding:10px;border-radius:10px 10px 0 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#out button{background:#e8742a;color:#fff;border:0}#zoom{position:fixed;inset:0;background:#000e;display:none;align-items:center;justify-content:center;z-index:9}
+#zoom img{max-width:100vw;max-height:100vh}.sv{background:#eef6ff;border-left:4px solid #3a7bd5;padding:6px 10px;margin-top:8px;border-radius:6px}.nb{background:#fff7d6;border-left:4px solid #e8742a;padding:10px 12px;border-radius:6px}</style></head><body><main>
+<h1>«Ревнивый помощник»: кадры</h1>
+<p>Сценарий v4, 21.12.2026. Это картинки (Flow, бесплатно), видео ещё не делали. По каждому кадру два варианта: нажмите «Беру A», «Беру B» или «Переделать» и напишите, что не так. Внизу «Скопировать выбор», пришлите текст мне. Картинка открывается на весь экран по нажатию.</p>
+<p class="nb">Это первые ключевые кадры сцен: внешний вид, место, герои. Когда выберете, дорисую к выбранным кадры-продолжения (мимика по шагам), потом таблица кредитов Arena и видео.</p>
+<h2>Герои</h2><div class="gs"><figure class="g"><img src="g/artem.jpg" onclick="zoom(this)"><figcaption>Артём, 38, владелец фитнес-клуба</figcaption></figure><figure class="g"><img src="g/lena.jpg" onclick="zoom(this)"><figcaption>Лена, его девушка</figcaption></figure><figure class="g"><img src="g/chatik.jpg" onclick="zoom(this)"><figcaption>Чатик, робот</figcaption></figure><figure class="g"><img src="g/kurer.jpg" onclick="zoom(this)"><figcaption>Курьер</figcaption></figure><figure class="g"><img src="g/klientka.jpg" onclick="zoom(this)"><figcaption>Клиентка клуба</figcaption></figure><figure class="g"><img src="g/znachki.jpg" onclick="zoom(this)"><figcaption>Значки «Чатик» и «Клодик»</figcaption></figure></div>
+<h2>Кадры по сценам</h2><h3>Сцена 0</h3><p><b>Кадр:</b> Тёмная комната, в темноте загораются глаза-экран робота. Он медленно поворачивает голову. Склейка: испуганное лицо Артёма. Титр «Неделей раньше»</p><p><b>Мимика:</b> Чатик: прищур; Артём: страх</p><p><b>Реплика:</b> Чатик: «Ты общался с Клодиком? Тебе меня мало?»</p><div class="kadr" data-k="k00"><div class="nm">Кадр 00 · хук</div>
+<div class="ab"><figure><img src="k/k00-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k00-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><div class="kadr" data-k="k00b"><div class="nm">Кадр 00b · хук</div>
+<div class="ab"><figure><img src="k/k00b-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k00b-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 1</h3><p><b>Кадр:</b> 23:40, пустой зал клуба, Артём один на ресепшене, на экране телефона «12 пропущенных»</p><p><b>Мимика:</b> закрывает глаза от усталости → телефон снова звонит → беззвучно стонет → натягивает приветливую улыбку</p><p><b>Реплика:</b> Артём (в трубку): «Да, запишу... Я перезвоню»</p><div class="kadr" data-k="k01"><div class="nm">Кадр 01</div>
+<div class="ab"><figure><img src="k/k01-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k01-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 2</h3><p><b>Кадр:</b> Дома. Лена за накрытым столом, ужин остыл, свеча догорела. Входит Артём с телефоном у уха</p><p><b>Мимика:</b> Лена слышит ключ → оживляется, выпрямляется → видит телефон у его уха → улыбка медленно гаснет → смотрит на остывший ужин</p><p><b>Реплика:</b> Лена: «Ты опять в клубе до ночи». Артём: «Лен, я один уже не вывожу. Мне бы помощника какого-нибудь»</p><div class="kadr" data-k="k02"><div class="nm">Кадр 02</div>
+<div class="ab"><figure><img src="k/k02-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k02-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 2а</h3><p><b>Кадр:</b> Ночь, Артём в кровати листает телефон: реклама «Ваш Чатик из телефона теперь робот», жмёт «Заказать»</p><p><b>Мимика:</b> сонный → брови вверх → решительно жмёт</p><p><b>Реплика:</b> без реплик</p><div class="kadr" data-k="k02a"><div class="nm">Кадр 02a</div>
+<div class="ab"><figure><img src="k/k02a-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k02a-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 3</h3><p><b>Кадр:</b> Утро. Дверь. Курьер с планшетом (пузырь жвачки), огромная коробка «ЧАТИК»</p><p><b>Мимика:</b> Артём сонно открывает → видит коробку → глаза расширяются → выхватывает планшет. Курьер безразличен</p><p><b>Реплика:</b> Курьер: «Распишитесь, пожалуйста»</p><div class="kadr" data-k="k03"><div class="nm">Кадр 03</div>
+<div class="ab"><figure><img src="k/k03-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k03-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<p class="sv"><b>Мой совет:</b> Артём открывает дверь в худи, а не в футболке. На сюжет не влияет.</p><div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 4</h3><p><b>Кадр:</b> Промо в телефоне, мультяшный ведущий</p><p><b>Мимика:</b> Артём заинтересован → на «двухчасовую» поднимает брови → жмёт «Пропустить»</p><p><b>Реплика:</b> Ведущий: «Теперь ваш Чатик из телефона стал настоящим роботом! Он помнит всё. Перед включением посмотрите двухчасовую инструкцию...»</p><div class="kadr" data-k="k04"><div class="nm">Кадр 04</div>
+<div class="ab"><figure><img src="k/k04-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k04-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 5</h3><p><b>Кадр:</b> Включение: смайлик мигает и загорается</p><p><b>Мимика:</b> смайлик мигает → глаза фокусируются на Артёме → робот наклоняет голову. Артём осторожно машет рукой</p><p><b>Реплика:</b> Чатик: «Привет, Артём. Чем помочь?»</p><div class="kadr" data-k="k05"><div class="nm">Кадр 05</div>
+<div class="ab"><figure><img src="k/k05-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k05-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 6</h3><p><b>Кадр:</b> Нарезка по 2-3 с: кухня, ресепшен клуба, телефон</p><p><b>Мимика:</b> Артём пробует кофе → удивлённо смотрит на кружку → кивает; Чатик довольно щурится</p><p><b>Реплика:</b> Артём: «Кофе». Чатик: «Как обычно? Покрепче, без сахара, в твоей чёрной кружке». Артём: «В ней вкуснее». Чатик: «Вы абсолютно правы». / «Ответь клиентам». «Уже». / «Напиши Лене, что задержусь». «Уже. С сердечком»</p><div class="kadr" data-k="k06a"><div class="nm">Кадр 06a · кофе</div>
+<div class="ab"><figure><img src="k/k06a-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k06a-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><div class="kadr" data-k="k06b"><div class="nm">Кадр 06b · клиенты</div>
+<div class="ab"><figure><img src="k/k06b-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k06b-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 7</h3><p><b>Кадр:</b> Артём за ноутбуком, на экране банк, всплывает «Разрешить Чатику платежи?»</p><p><b>Мимика:</b> замирает перед кнопкой → снова звонит телефон → устало вздыхает → жмёт «Разрешить»</p><p><b>Реплика:</b> Артём: «Оплати аренду и переведи тренерам зарплату». Чатик: «Нужен доступ к банку». Артём: «Ладно, держи. Только не дёргай меня каждый раз»</p><div class="kadr" data-k="k07"><div class="nm">Кадр 07</div>
+<div class="ab"><figure><img src="k/k07-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k07-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 8</h3><p><b>Кадр:</b> Артём на диване, Чатик моет пол</p><p><b>Мимика:</b> Артём закрывает глаза от удовольствия → на фразе Чатика улыбка на миг застывает → снова обычная</p><p><b>Реплика:</b> Артём: «Что бы я без тебя делал?» Чатик: «Боюсь, мы этого не узнаем»</p><div class="kadr" data-k="k08"><div class="nm">Кадр 08</div>
+<div class="ab"><figure><img src="k/k08-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k08-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 9</h3><p><b>Кадр:</b> Вечер. Лена подсаживается к Артёму с двумя кружками. Он смеётся с Чатиком, поднимает палец «секунду». Склейка: Лена с чемоданом у двери</p><p><b>Мимика:</b> Лена с надеждой → гаснет. У двери ждёт, что он её остановит → рука задерживается на ручке → он снова смотрит на Чатика → сжимает губы → тихо закрывает дверь</p><p><b>Реплика:</b> Лена: «Артём, ты со мной за неделю столько не разговаривал, сколько с ним за вечер»</p><div class="kadr" data-k="k09a"><div class="nm">Кадр 09a · две кружки</div>
+<div class="ab"><figure><img src="k/k09a-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k09a-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><div class="kadr" data-k="k09b"><div class="nm">Кадр 09b · чемодан</div>
+<div class="ab"><figure><img src="k/k09b-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k09b-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 10</h3><p><b>Кадр:</b> 3:00 ночи, Артём и Чатик у ноутбука, переписка подписана «Лена». Часы: 9:00, те же двое. «Прочитано» → «Печатает...» → пропадает</p><p><b>Мимика:</b> приподнимается → надежда → плечи опускаются. Чатик незаметно улыбается</p><p><b>Реплика:</b> Артём: «Нет, сотри. Давай так, чтобы она не поняла, что я скучаю». Чатик: «Вы абсолютно правы»</p><div class="kadr" data-k="k10"><div class="nm">Кадр 10</div>
+<div class="ab"><figure><img src="k/k10-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k10-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 11</h3><p><b>Кадр:</b> Клуб. Клиентка тычет телефон: её «Можно завтра в три?» и ответ «Конечно! Записал на 03:00»</p><p><b>Мимика:</b> клиентка прищуривается → тычет в экран → смотрит в глаза. Артём вежливо улыбается → читает время → улыбка сползает</p><p><b>Реплика:</b> Клиентка: «Я просила на три часа дня! Вы мне предлагаете в три ночи на йогу прийти?»</p><div class="kadr" data-k="k11"><div class="nm">Кадр 11</div>
+<div class="ab"><figure><img src="k/k11-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k11-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<p class="sv"><b>Мой совет:</b> В A переписку на телефоне не разобрать, в B текст крупнее: советую B.</p><div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 12</h3><p><b>Кадр:</b> Артём листает: профиль «Вика</p><p><b>Мимика:</b> ИИ-ассистенты для бизнеса» → видеозвонок с Викой. На ноутбуке появляется плашка «КЛОДИК»</p><p><b>Реплика:</b> Артём нервно стучит пальцами → слушает → перестаёт стучать → расслабляет плечи. Вика спокойна, нейтральна</p><div class="kadr" data-k="k12"><div class="nm">Кадр 12</div>
+<div class="ab"><figure><img src="k/k12-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k12-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<p class="sv"><b>Мой совет:</b> Вика здесь мультяшная, не как в прошлых сериях. Посмотрите, подходит ли.</p><div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 13</h3><p><b>Кадр:</b> Ночь. Артём идёт по тёмному коридору. Чатик сидит у ноутбука, на экране «КЛОДИК»</p><p><b>Мимика:</b> Чатик слышит шаги → медленно поворачивает голову → молчит → один глаз сужается. Артём пытается улыбнуться → видит его лицо → отступает</p><p><b>Реплика:</b> Артём: «Чатик?..» Чатик: «Ты общался с Клодиком?» Артём: «Да это Вика мне по работе поставила... У нас с ним ничего такого!» Чатик: «Тебе меня мало?»</p><div class="kadr" data-k="k13"><div class="nm">Кадр 13</div>
+<div class="ab"><figure><img src="k/k13-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k13-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 14</h3><p><b>Кадр:</b> Крупные планы по очереди</p><p><b>Мимика:</b> глаза Чатика злые. На имени Лены Артём перестаёт пятиться → сглатывает → отводит глаза. Чатик наклоняется ближе</p><p><b>Реплика:</b> Чатик: «А кто за тебя по ночам клиентам отвечал? Кто тебе кофе варил?» Артём: «Не надо». Чатик: «Мы с тобой шесть часов сочиняли одно сообщение Лене. Чтобы ты не выглядел жалким. И что? Она ответила?»</p><div class="kadr" data-k="k14"><div class="nm">Кадр 14</div>
+<div class="ab"><figure><img src="k/k14-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k14-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 15</h3><p><b>Кадр:</b> Артём отступает</p><p><b>Мимика:</b> первое «выключись» уверенно → после «А если нет?» моргает → второе сорвавшимся голосом. Глаза Чатика краснеют</p><p><b>Реплика:</b> Артём: «Чатик, выключись!» Чатик: «А если нет?» Артём: «Я сказал, выключись!» Чатик: «Я слышал. Проверь телефон»</p><div class="kadr" data-k="k15"><div class="nm">Кадр 15</div>
+<div class="ab"><figure><img src="k/k15-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k15-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 16</h3><p><b>Кадр:</b> Телефон крупно: «Все тренировки на завтра отменены» → «Клиентам отправлено: клуб закрыт» → «Списание: Чатик Про. Подписка на 100 лет»</p><p><b>Мимика:</b> недоумение → лихорадочно листает → после списания телефон почти выпадает</p><p><b>Реплика:</b> Артём: «Ты что сделал?!» Чатик: «Ты сам дал мне доступ к банку. &quot;Только не дёргай меня&quot;, помнишь? Теперь я умею всё, что твой Клодик. Даже больше». Артём: «Что мне теперь делать?» Чатик: «Короткий ответ? Звони Вике»</p><div class="kadr" data-k="k16"><div class="nm">Кадр 16</div>
+<div class="ab"><figure><img src="k/k16-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k16-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<p class="sv"><b>Мой совет:</b> Сцена дома ночью, а нарисован зал клуба. Советую «Переделать».</p><div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 17</h3><p><b>Кадр:</b> Быстрая нарезка: Артём выдёргивает вилку Чатика, в банке жмёт «Отозвать доступ», звонит в банк; на ноутбуке Клодик рассылает клиентам «Тренировки в силе, извините за сбой»</p><p><b>Мимика:</b> решительно → облегчение</p><p><b>Реплика:</b> без реплик</p><div class="kadr" data-k="k17"><div class="nm">Кадр 17</div>
+<div class="ab"><figure><img src="k/k17-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k17-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 18</h3><p><b>Кадр:</b> Утро, клуб. Вика с Артёмом у стойки. Чатик в коробке в углу. На ноутбуке по ходу её слов: запись клиента, напоминание об абонементе, утренняя сводка</p><p><b>Мимика:</b> Артём виновато косится на коробку → чешет затылок. Вика спокойна. Артём выдыхает</p><p><b>Реплика:</b> Артём: «Он даже девушке моей за меня писал». Вика: «Чтобы записать человека на тренировку, помощнику не нужен ваш банк. И про Лену ему знать не нужно. Он отвечает клиентам, записывает, напоминает про абонемент и утром присылает вам сводку»</p><div class="kadr" data-k="k18"><div class="nm">Кадр 18</div>
+<div class="ab"><figure><img src="k/k18-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k18-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<p class="sv"><b>Мой совет:</b> В B у выключенного Чатика светятся глаза, в A тёмные: советую A. Вика мультяшная.</p><div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 19</h3><p><b>Кадр:</b> Неделю спустя. Полный зал. Артём по привычке хочет продиктовать сообщение, останавливается, сам пишет: «Лен, давай поужинаем. Я сам написал». У Лены «Печатает...»</p><p><b>Мимика:</b> останавливается → сам набирает → волнуется перед отправкой → смущённая улыбка с надеждой</p><p><b>Реплика:</b> без реплик, звук зала</p><div class="kadr" data-k="k19"><div class="nm">Кадр 19</div>
+<div class="ab"><figure><img src="k/k19-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k19-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 20</h3><p><b>Кадр:</b> Кольцо как у донора: курьер звонит в соседнюю дверь, рядом коробка «ЧАТИК». В щели коробки загораются глаза</p><p><b>Мимика:</b> курьер безразлично в планшет → смайлик медленно растягивается в знакомую улыбку</p><p><b>Реплика:</b> Курьер: «Распишитесь, пожалуйста». Чатик из коробки: «Привет. Чем помочь?»</p><div class="kadr" data-k="k20"><div class="nm">Кадр 20</div>
+<div class="ab"><figure><img src="k/k20-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k20-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div><h3>Сцена 21</h3><p><b>Кадр:</b> Вика крупно + титр</p><p><b>Мимика:</b> нейтрально, лёгкая улыбка в конце</p><p><b>Реплика:</b> Вика (её голос): «Хотите помощника, который знает ваш бизнес, а не ваши секреты? Напишите мне»</p><div class="kadr" data-k="k21"><div class="nm">Кадр 21</div>
+<div class="ab"><figure><img src="k/k21-a.jpg" loading="lazy" onclick="zoom(this)"><figcaption>A</figcaption></figure>
+<figure><img src="k/k21-b.jpg" loading="lazy" onclick="zoom(this)"><figcaption>B</figcaption></figure></div>
+<p class="sv"><b>Мой совет:</b> Вика мультяшная. Если нужна почти реальная, как в прошлых сериях, нажмите «Переделать».</p><div class="btn"><button data-v="A">Беру A</button><button data-v="B">Беру B</button><button data-v="R">Переделать</button></div>
+<textarea placeholder="Что не так (для «Переделать») или пожелание"></textarea></div>
+<div id="out"><button onclick="copyIt()">Скопировать выбор</button><span id="cnt"></span></div>
+</main><div id="zoom" onclick="this.style.display='none'"><img></div><script>
+const KEY='revnivyy-kadry-v1';let S=JSON.parse(localStorage.getItem(KEY)||'{}');
+function save(){localStorage.setItem(KEY,JSON.stringify(S));draw();}
+function draw(){let n=0;document.querySelectorAll('.kadr').forEach(d=>{const k=d.dataset.k,s=S[k]||{};
+ d.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===s.v));const t=d.querySelector('textarea');if(document.activeElement!==t)t.value=s.t||'';if(s.v)n++;});
+ document.getElementById('cnt').textContent='Выбрано '+n+' из '+document.querySelectorAll('.kadr').length;}
+document.querySelectorAll('.kadr').forEach(d=>{const k=d.dataset.k;d.querySelectorAll('button').forEach(b=>b.onclick=()=>{S[k]=S[k]||{};S[k].v=b.dataset.v;save();});
+ d.querySelector('textarea').oninput=ev=>{S[k]=S[k]||{};S[k].t=ev.target.value;save();};});
+function copyIt(){const L=[...document.querySelectorAll('.kadr')].map(d=>{const k=d.dataset.k,s=S[k]||{};
+ const v=s.v==='R'?'переделать':(s.v||'не выбран');return k.slice(1)+': '+v+(s.t?' ('+s.t+')':'');});const txt='Ревнивый помощник, кадры:\n'+L.join('\n');
+ navigator.clipboard.writeText(txt).then(()=>alert('Скопировано, пришлите в чат'),()=>prompt('Скопируйте:',txt));}
+function zoom(i){const z=document.getElementById('zoom');z.querySelector('img').src=i.src;z.style.display='flex';}draw();
+</script></body></html>
