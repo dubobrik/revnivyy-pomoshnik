@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Ревнивый помощник: монтаж и музыка</title>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#141619;color:#eef0f4;margin:0;padding:16px;line-height:1.45}
+.wrap{max-width:760px;margin:0 auto} h1{font-size:24px;margin:0 0 8px} .lead{color:#a7b0c0;margin:0 0 16px}
+h2{font-size:18px;margin:26px 0 8px;border-top:1px solid #2c313f;padding-top:16px}
+video{width:100%;max-width:420px;border-radius:12px;background:#000;display:block;margin:0 auto}
+ul{padding-left:20px;margin:8px 0} li{margin:4px 0} .note{color:#f0be6a}
+.tr{background:#1b1f27;border:1px solid #2c313f;border-radius:12px;padding:12px;margin:10px 0}
+.tr b{font-size:16px} .tr p{margin:4px 0 8px;color:#a7b0c0;font-size:14.5px} audio{width:100%}
+button{font-size:16px;cursor:pointer} .pick{margin-top:8px;width:100%;padding:12px;border-radius:10px;border:1px solid #3a4150;background:#1e222b;color:#eef0f4}
+.pick.on{background:#2f7d43;border-color:#57c271;font-weight:700}
+.big{margin-top:10px;width:100%;padding:12px;border-radius:10px;border:0;background:#3a4a6b;color:#fff}
+textarea{width:100%;box-sizing:border-box;min-height:90px;padding:10px;border-radius:10px;border:1px solid #3a4150;background:#0f1115;color:#eef0f4;font-size:15px}
+#out{margin-top:8px;color:#7fd88f;font-size:14px;white-space:pre-wrap}
+</style></head><body><div class="wrap">
+<h1>Ревнивый помощник: монтаж v1</h1>
+<p class="lead">Собрано из твоего выбора клипов. Пока без музыки: сначала выбери трек ниже, потом я наложу только его.</p>
+
+<video id="v" src="revnivyy-v1-bez-muzyki.mp4" controls playsinline preload="metadata"></video>
+<button class="big" onclick="full()">Смотреть на весь экран</button>
+
+<h2>Что сделано</h2>
+<ul>
+<li>2:58, вертикаль 9:16. Это укладывается в лимит Reels в 3 минуты.</li>
+<li>Камера в каждой сцене встаёт на того, кто говорит, паузы между репликами укорочены.</li>
+<li><span class="note">Телефон Артёма (2:01):</span> кадр с телефоном остановлен на 7 секунд, три надписи появляются крупно по одной и держатся вместе: «Все тренировки на завтра отменены», «Клиентам отправлено: клуб закрыт», «Списание: Чатик Про. Подписка на 100 лет». Стоит сразу после «Проверь телефон», до «Ты что сделал?!». В самих клипах 19 и 20 экран виден только первые 2 секунды, дальше Артём его отворачивает.</li>
+<li>После клипа 5 идёт голос Артёма «Ой, два часа читать... Ну его нафиг», середина вырезана.</li>
+<li>Картинки без видео: испуганный Артём в начале, реклама «Ваш Чатик теперь робот», Лена с чемоданом, Артём выдёргивает вилку, Артём сам пишет Лене.</li>
+<li>Титры «Неделей раньше» и «Неделю спустя» из сценария.</li>
+<li><span class="note">Моя инициатива:</span> на клипе 23 титр «А у соседа всё только начинается...», чтобы было понятно, зачем курьер с коробкой. Скажи, если убрать.</li>
+<li>Субтитры на все реплики, в конце «Напишите в личные сообщения».</li>
+</ul>
+
+<h2>Музыка: выбери одну</h2>
+<p class="lead">Отрывки по 30 секунд. Все четыре трека новые, в твоих роликах ещё не звучали. Бесплатные (Mixkit), но не трендовые. Под репликами музыка будет еле слышна, громче только там, где никто не говорит.</p>
+<div id="tracks"></div>
+
+<h2>Замечания к монтажу</h2>
+<textarea id="rem" placeholder="Например: 1:20 убрать паузу, титр про соседа убрать..."></textarea>
+<button class="big" onclick="copy()">Скопировать выбор и замечания</button>
+<div id="out"></div>
+</div>
+<script>
+const T=[
+ ['2','Comical','Ahjay Stelino','комедийная, бодрая, как в мультике'],
+ ['595','Secret Garden','Eugenio Mininni','игривая, с хитринкой'],
+ ['140','Cyberpunk City','Alejandro Magaña','электронная, «роботная», с напряжением'],
+ ['613','Sicilian Coffee','Eugenio Mininni','крадущаяся комедия, как в детективе'],
+];
+const K='revnivyy-montazh-v1'; let S=JSON.parse(localStorage.getItem(K)||'{}');
+function save(){localStorage.setItem(K,JSON.stringify(S))}
+function draw(){document.getElementById('tracks').innerHTML=T.map(t=>`<div class="tr"><b>${t[0]} · ${t[1]}</b><p>${t[2]} · ${t[3]}</p>
+<audio controls preload="none" src="muz-${t[0]}.mp3"></audio>
+<button class="pick ${S.m==t[0]?'on':''}" onclick="S.m='${t[0]}';save();draw()">${S.m==t[0]?'Выбрана ✓':'Беру '+t[0]}</button></div>`).join('')}
+draw(); const r=document.getElementById('rem'); r.value=S.rem||''; r.oninput=()=>{S.rem=r.value;save()};
+document.addEventListener('play',e=>{document.querySelectorAll('audio,video').forEach(a=>{if(a!==e.target)a.pause()})},true);
+function full(){const v=document.getElementById('v');(v.requestFullscreen||v.webkitEnterFullscreen||v.webkitRequestFullscreen).call(v);v.play()}
+function copy(){const t='Ревнивый помощник, монтаж v1: музыка '+(S.m?S.m+' '+T.find(x=>x[0]==S.m)[1]:'не выбрана')+(S.rem?'\nЗамечания: '+S.rem:'');
+ navigator.clipboard.writeText(t).then(()=>{document.getElementById('out').textContent='Скопировано, вставь в чат:\n'+t},()=>{document.getElementById('out').textContent=t})}
+</script></body></html>
